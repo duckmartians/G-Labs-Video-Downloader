@@ -1,6 +1,6 @@
 <h1 align="center">G-Labs Video Downloader</h1>
 
-<p align="center"><b>Ứng dụng desktop miễn phí tải video, nhạc MP3, thumbnail và phụ đề từ YouTube, TikTok, Facebook, Instagram, X và hơn 1.800 trang khác — không cần cài thêm gì.</b></p>
+<p align="center"><b>Ứng dụng desktop miễn phí tải video, nhạc MP3, thumbnail và phụ đề từ YouTube, TikTok, Facebook, Instagram, X và hơn 1.800 trang khác - không cần cài thêm gì.</b></p>
 
 <p align="center">
   <a href="README.md">English</a> ·
@@ -16,7 +16,7 @@
 
 ## Cài đặt
 
-### Bước 1 — Chọn đúng bản cho máy của bạn
+### Bước 1 - Chọn đúng bản cho máy của bạn
 
 Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest)**, rồi chọn tệp theo đúng máy:
 
@@ -25,13 +25,13 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Lab
 | 🪟 **Windows 64-bit (x64)** | [`GLabsVideoDownloader-<version>-setup.exe`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Bộ cài đặt |
 | 🍎 **Mac chip Apple (M1/M2/M3/M4)** | [`GLabsVideoDownloader-<version>-arm64.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Chưa có bản cho Mac chip Intel |
 
-### Bước 2 — Cài đặt
+### Bước 2 - Cài đặt
 
 <details open>
 <summary><b>🪟 Trên Windows</b></summary>
 
 1. Mở tệp **`GLabsVideoDownloader-<version>-setup.exe`** vừa tải.
-2. Nếu hiện bảng **"Windows protected your PC"** (SmartScreen): bấm **More info** → **Run anyway**. *(App chưa mua chứng chỉ ký của Microsoft nên bị cảnh báo — không phải virus.)*
+2. Nếu hiện bảng **"Windows protected your PC"** (SmartScreen): bấm **More info** → **Run anyway**. *(App chưa mua chứng chỉ ký của Microsoft nên bị cảnh báo - không phải virus.)*
 3. Làm theo trình cài đặt (có thể đổi thư mục cài) tới khi xong.
 4. Mở app từ **Start Menu** hoặc lối tắt trên **Desktop**.
 
@@ -50,18 +50,18 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Lab
 
 </details>
 
-### Bước 3 — Miễn phí, không cần tài khoản
+### Bước 3 - Miễn phí, không cần tài khoản
 
-App **miễn phí**: không tài khoản, không mã bản quyền, không khoá tính năng. Engine tải (yt-dlp) và FFmpeg đã đóng gói sẵn — không cần cài Python, yt-dlp hay FFmpeg.
+App **miễn phí**: không tài khoản, không mã bản quyền, không khoá tính năng. Engine tải (yt-dlp) và FFmpeg đã đóng gói sẵn - không cần cài Python, yt-dlp hay FFmpeg.
 
-App **kiểm tra bản mới trên GitHub Releases** mỗi lần mở (huy hiệu phiên bản trên thanh tiêu đề). Bấm **Cập nhật ngay**: trên Windows app tải và chạy bộ cài mới rồi khởi động lại; trên macOS app đóng lại và mở tệp `.dmg` mới — kéo app vào Applications để thay bản cũ.
+App **kiểm tra bản mới trên GitHub Releases** mỗi lần mở (huy hiệu phiên bản trên thanh tiêu đề). Bấm **Cập nhật ngay**: trên Windows app tải và chạy bộ cài mới rồi khởi động lại; trên macOS app đóng lại và mở tệp `.dmg` mới - kéo app vào Applications để thay bản cũ.
 
 ---
 
 ## Lần chạy đầu tiên
 
-1. **Dán một hoặc nhiều link** vào ô **Link cần tải** — video lẻ, playlist, cả kênh hay YouTube Shorts; mỗi dòng một link.
-2. **Chọn định dạng** ở mục **Định dạng & chất lượng** — MP4, MP3, thumbnail, phụ đề, kết hợp tuỳ ý.
+1. **Dán một hoặc nhiều link** vào ô **Link cần tải** - video lẻ, playlist, cả kênh hay YouTube Shorts; mỗi dòng một link.
+2. **Chọn định dạng** ở mục **Định dạng & chất lượng** - MP4, MP3, thumbnail, phụ đề, kết hợp tuỳ ý.
 3. **Thêm vào hàng đợi.** Với playlist hoặc kênh, dùng **Xem trước & chọn** để tick đúng video muốn tải.
 4. **Bấm Bắt đầu tải.** File mặc định về `Documents/G-Labs Video Downloader` (đổi ở **Cài đặt → Thư mục lưu**).
 
@@ -71,18 +71,18 @@ App **kiểm tra bản mới trên GitHub Releases** mỗi lần mở (huy hiệ
 
 ![G-Labs Video Downloader](docs/screenshots/01-main-v2.png)
 
-- **Dán gì cũng được** — video lẻ, playlist, cả kênh, YouTube Shorts; dán nhiều link, mỗi dòng một link. Nút **?** mở hướng dẫn mọi nền tảng và kiểu link hỗ trợ.
-- **Chọn nhiều định dạng cùng lúc** — MP4 (tốt nhất / 1080p / 720p / 480p, là **mức trần** độ phân giải) · MP3 (320 / 256 / 192 / 128 kbps) · thumbnail JPG · phụ đề SRT · **chỉ lấy kèm** (thumbnail/phụ đề mà không tải video).
-- **Thêm trước, tải khi sẵn sàng** — link vào bảng trước; **Bắt đầu / Tạm dừng / Dừng** là các nút riêng.
-- **Hàng đợi song song** — 1–10 luồng (mặc định 3), hiển thị %, tốc độ, thời gian còn lại; **lọc theo trạng thái** (đang xử lý / hoàn thành / lỗi / huỷ) và tick chọn hàng để chỉ chạy mục đã chọn.
-- **Xem trước playlist / kênh** — lấy danh sách trước rồi tick video muốn tải (kênh YouTube có tab Video/Shorts); danh sách chảy về theo thời gian thực.
-- **Chống tải trùng** — lịch sử tải bền vững, tự bỏ qua video đã tải (theo định dạng); bấm một nút nếu muốn tải lại.
-- **Thử lại** — từng mục, hoặc tất cả mục lỗi (engine cũng tự thử lại với backoff).
-- **Xuất CSV / lấy link** — xuất hàng đợi và lỗi (Excel đọc đẹp, UTF-8 BOM), hoặc lấy link tải trực tiếp mà không cần tải; nhật ký hoạt động có nút copy/xuất.
-- **Cookie lưu theo nền tảng** — `cookies.txt` Netscape, JSON từ extension hoặc chuỗi header thô `a=1; b=2`, cho video giới hạn tuổi / cần đăng nhập và **playlist riêng tư**.
-- **Proxy pool** — proxy định dạng nào cũng được, lưu thành danh sách, xoay vòng, kiểm tra lại và xoá proxy lỗi bằng một cú bấm.
-- **Engine tự cập nhật** — engine tải kiểm tra bản mới mỗi 24 giờ (kèm nút **Cập nhật engine** thủ công) nên trang đổi gì cũng không sợ hỏng.
-- **6 ngôn ngữ** — English, Tiếng Việt, 简体中文, Español, العربية (RTL), Русский.
+- **Dán gì cũng được** - video lẻ, playlist, cả kênh, YouTube Shorts; dán nhiều link, mỗi dòng một link. Nút **?** mở hướng dẫn mọi nền tảng và kiểu link hỗ trợ.
+- **Chọn nhiều định dạng cùng lúc** - MP4 (tốt nhất / 1080p / 720p / 480p, là **mức trần** độ phân giải) · MP3 (320 / 256 / 192 / 128 kbps) · thumbnail JPG · phụ đề SRT · **chỉ lấy kèm** (thumbnail/phụ đề mà không tải video).
+- **Thêm trước, tải khi sẵn sàng** - link vào bảng trước; **Bắt đầu / Tạm dừng / Dừng** là các nút riêng.
+- **Hàng đợi song song** - 1-10 luồng (mặc định 3), hiển thị %, tốc độ, thời gian còn lại; **lọc theo trạng thái** (đang xử lý / hoàn thành / lỗi / huỷ) và tick chọn hàng để chỉ chạy mục đã chọn.
+- **Xem trước playlist / kênh** - lấy danh sách trước rồi tick video muốn tải (kênh YouTube có tab Video/Shorts); danh sách chảy về theo thời gian thực.
+- **Chống tải trùng** - lịch sử tải bền vững, tự bỏ qua video đã tải (theo định dạng); bấm một nút nếu muốn tải lại.
+- **Thử lại** - từng mục, hoặc tất cả mục lỗi (engine cũng tự thử lại với backoff).
+- **Xuất CSV / lấy link** - xuất hàng đợi và lỗi (Excel đọc đẹp, UTF-8 BOM), hoặc lấy link tải trực tiếp mà không cần tải; nhật ký hoạt động có nút copy/xuất.
+- **Cookie lưu theo nền tảng** - `cookies.txt` Netscape, JSON từ extension hoặc chuỗi header thô `a=1; b=2`, cho video giới hạn tuổi / cần đăng nhập và **playlist riêng tư**.
+- **Proxy pool** - proxy định dạng nào cũng được, lưu thành danh sách, xoay vòng, kiểm tra lại và xoá proxy lỗi bằng một cú bấm.
+- **Engine tự cập nhật** - engine tải kiểm tra bản mới mỗi 24 giờ (kèm nút **Cập nhật engine** thủ công) nên trang đổi gì cũng không sợ hỏng.
+- **6 ngôn ngữ** - English, Tiếng Việt, 简体中文, Español, العربية (RTL), Русский.
 
 ---
 
@@ -92,7 +92,7 @@ App **kiểm tra bản mới trên GitHub Releases** mỗi lần mở (huy hiệ
 
 ![Cửa sổ chính](docs/screenshots/01-main-v2.png)
 
-Cột trái gồm **Link cần tải**, **Định dạng & chất lượng**, **Cài đặt** (số luồng tải song song, thư mục lưu), **Cookie** và **Proxy**; cột phải là **Hàng đợi tải** với Bắt đầu / Tạm dừng / Dừng, bộ lọc trạng thái, **Thử lại lỗi**, **Xuất CSV**, nút lấy link tải trực tiếp, cùng phiên bản engine và nút **Cập nhật engine**. Đặt số luồng cao dễ bị YouTube chặn tạm (HTTP 429) — mặc định 3 là an toàn.
+Cột trái gồm **Link cần tải**, **Định dạng & chất lượng**, **Cài đặt** (số luồng tải song song, thư mục lưu), **Cookie** và **Proxy**; cột phải là **Hàng đợi tải** với Bắt đầu / Tạm dừng / Dừng, bộ lọc trạng thái, **Thử lại lỗi**, **Xuất CSV**, nút lấy link tải trực tiếp, cùng phiên bản engine và nút **Cập nhật engine**. Đặt số luồng cao dễ bị YouTube chặn tạm (HTTP 429) - mặc định 3 là an toàn.
 
 ### 📋 Xem trước playlist / kênh
 
@@ -110,23 +110,23 @@ Nút **?** mở hướng dẫn chi tiết mọi nền tảng được hỗ trợ
 
 ![Cookie](docs/screenshots/04-cookies-v2.png)
 
-Cho video giới hạn tuổi / cần đăng nhập và playlist riêng tư. Dán hoặc nhập cookie định dạng NÀO cũng được — `cookies.txt` Netscape, JSON export từ extension, hoặc chuỗi header thô `a=1; b=2` (chuỗi thô cần chọn một nền tảng cụ thể để biết domain). Cookie được lưu theo từng nền tảng, và mỗi cookie đã lưu hiện rõ có **đăng nhập** hay không.
+Cho video giới hạn tuổi / cần đăng nhập và playlist riêng tư. Dán hoặc nhập cookie định dạng NÀO cũng được - `cookies.txt` Netscape, JSON export từ extension, hoặc chuỗi header thô `a=1; b=2` (chuỗi thô cần chọn một nền tảng cụ thể để biết domain). Cookie được lưu theo từng nền tảng, và mỗi cookie đã lưu hiện rõ có **đăng nhập** hay không.
 
 #### Để cookie YouTube dùng được lâu
 
-YouTube **xoay vòng cookie đăng nhập vài giờ một lần**, nên cookie export từ trình duyệt thường sẽ hỏng nhanh — vừa nhập thì tải được, sang phiên sau lại hết hạn dù file vẫn còn nguyên. Để cookie bền:
+YouTube **xoay vòng cookie đăng nhập vài giờ một lần**, nên cookie export từ trình duyệt thường sẽ hỏng nhanh - vừa nhập thì tải được, sang phiên sau lại hết hạn dù file vẫn còn nguyên. Để cookie bền:
 
 1. Mở **cửa sổ ẩn danh (Incognito)** và đăng nhập YouTube.
 2. **Export cookie ngay** (vd extension Cookie-Exporter).
-3. **Đóng luôn cửa sổ ẩn danh** — đừng mở tab YouTube nào khác.
+3. **Đóng luôn cửa sổ ẩn danh** - đừng mở tab YouTube nào khác.
 
-Phiên ẩn danh bị "đóng băng", không có trình duyệt nào tiếp tục xoay token, nên cookie export ra giữ giá trị lâu hơn nhiều. Chuỗi header `document.cookie` sao chép tay sẽ **không dùng được** — cookie đăng nhập là HttpOnly, JS không đọc thấy.
+Phiên ẩn danh bị "đóng băng", không có trình duyệt nào tiếp tục xoay token, nên cookie export ra giữ giá trị lâu hơn nhiều. Chuỗi header `document.cookie` sao chép tay sẽ **không dùng được** - cookie đăng nhập là HttpOnly, JS không đọc thấy.
 
 ### 🌐 Proxy pool
 
 ![Proxy pool](docs/screenshots/05-proxy-v2.png)
 
-Dán proxy định dạng nào cũng được (`host:port:user:pass`, `user:pass@host:port`, URL `socks5://`, IPv6) và **thêm vào danh sách đã lưu**; mỗi video tải xoay vòng qua danh sách. Dòng không ghi scheme dùng loại mặc định; dòng bắt đầu bằng `#` bị bỏ qua. **Kiểm tra lại** test proxy (tối đa 20 proxy mỗi lượt), tự nhận diện HTTP / SOCKS4 / SOCKS5 và đánh dấu proxy hỏng — rồi **Xoá các proxy lỗi** bằng một cú bấm.
+Dán proxy định dạng nào cũng được (`host:port:user:pass`, `user:pass@host:port`, URL `socks5://`, IPv6) và **thêm vào danh sách đã lưu**; mỗi video tải xoay vòng qua danh sách. Dòng không ghi scheme dùng loại mặc định; dòng bắt đầu bằng `#` bị bỏ qua. **Kiểm tra lại** test proxy (tối đa 20 proxy mỗi lượt), tự nhận diện HTTP / SOCKS4 / SOCKS5 và đánh dấu proxy hỏng - rồi **Xoá các proxy lỗi** bằng một cú bấm.
 
 ### 🕘 Lịch sử
 
@@ -138,7 +138,7 @@ Lịch sử tải được lưu lại. Video đã tải theo một định dạn
 
 ![RTL (العربية)](docs/screenshots/07-rtl-arabic-v2.png)
 
-Chuyển giữa English, Tiếng Việt, 简体中文, Español, Русский và العربية — tiếng Ả Rập dùng giao diện phải-sang-trái hoàn chỉnh.
+Chuyển giữa English, Tiếng Việt, 简体中文, Español, Русский và العربية - tiếng Ả Rập dùng giao diện phải-sang-trái hoàn chỉnh.
 
 ---
 
@@ -157,21 +157,21 @@ Mọi thứ nằm trên máy bạn. Gỡ cài đặt trên Windows vẫn giữ l
 
 ## Khắc phục sự cố
 
-**Video giới hạn tuổi, cần đăng nhập hoặc playlist riêng tư bị lỗi** — thêm cookie của nền tảng đó ở mục **Cookie** và kiểm tra cookie đã lưu hiện là đã đăng nhập. Với YouTube, export từ cửa sổ ẩn danh như hướng dẫn ở [Để cookie YouTube dùng được lâu](#để-cookie-youtube-dùng-được-lâu).
+**Video giới hạn tuổi, cần đăng nhập hoặc playlist riêng tư bị lỗi** - thêm cookie của nền tảng đó ở mục **Cookie** và kiểm tra cookie đã lưu hiện là đã đăng nhập. Với YouTube, export từ cửa sổ ẩn danh như hướng dẫn ở [Để cookie YouTube dùng được lâu](#để-cookie-youtube-dùng-được-lâu).
 
-**Cookie YouTube hôm qua dùng được, hôm nay hỏng** — YouTube đã xoay vòng cookie. Export lại từ một phiên ẩn danh mới và đóng cửa sổ ngay.
+**Cookie YouTube hôm qua dùng được, hôm nay hỏng** - YouTube đã xoay vòng cookie. Export lại từ một phiên ẩn danh mới và đóng cửa sổ ngay.
 
-**Tải bị lỗi HTTP 429 / bị chặn tạm** — giảm **Tải song song** (mặc định 3 là an toàn), hoặc bật proxy pool.
+**Tải bị lỗi HTTP 429 / bị chặn tạm** - giảm **Tải song song** (mặc định 3 là an toàn), hoặc bật proxy pool.
 
-**Một trang đang tải được bỗng hỏng** — bấm **Cập nhật engine** trên thanh công cụ hàng đợi (chờ các video đang tải xong trước); engine cũng tự kiểm tra bản mới mỗi ngày.
+**Một trang đang tải được bỗng hỏng** - bấm **Cập nhật engine** trên thanh công cụ hàng đợi (chờ các video đang tải xong trước); engine cũng tự kiểm tra bản mới mỗi ngày.
 
-**"Không lấy được link nào" khi lấy link tải trực tiếp** — kiểm tra lại cookie và proxy.
+**"Không lấy được link nào" khi lấy link tải trực tiếp** - kiểm tra lại cookie và proxy.
 
-**Windows chặn ở "Windows protected your PC"** — bấm **More info → Run anyway**. App chưa mua chứng chỉ ký của Microsoft nên bị cảnh báo, không phải virus.
+**Windows chặn ở "Windows protected your PC"** - bấm **More info → Run anyway**. App chưa mua chứng chỉ ký của Microsoft nên bị cảnh báo, không phải virus.
 
-**macOS báo ứng dụng bị hỏng / không mở được** — app chưa được Apple ký. Chuột phải → **Open** ở lần đầu, hoặc chạy `xattr -dr com.apple.quarantine "/Applications/G-Labs Video Downloader.app"`.
+**macOS báo ứng dụng bị hỏng / không mở được** - app chưa được Apple ký. Chuột phải → **Open** ở lần đầu, hoặc chạy `xattr -dr com.apple.quarantine "/Applications/G-Labs Video Downloader.app"`.
 
-**Bản cập nhật không cài được** — tải bản mới nhất thủ công từ [Releases](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest).
+**Bản cập nhật không cài được** - tải bản mới nhất thủ công từ [Releases](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest).
 
 ---
 

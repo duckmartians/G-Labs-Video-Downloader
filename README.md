@@ -1,6 +1,6 @@
 <h1 align="center">G-Labs Video Downloader</h1>
 
-<p align="center"><b>A free desktop app to download videos, MP3 audio, thumbnails and subtitles from YouTube, TikTok, Facebook, Instagram, X and 1,800+ other sites — nothing else to install.</b></p>
+<p align="center"><b>A free desktop app to download videos, MP3 audio, thumbnails and subtitles from YouTube, TikTok, Facebook, Instagram, X and 1,800+ other sites - nothing else to install.</b></p>
 
 <p align="center">
   <b>English</b> ·
@@ -16,7 +16,7 @@
 
 ## Install
 
-### Step 1 — Pick the right build for your machine
+### Step 1 - Pick the right build for your machine
 
 Download the latest build from **[Releases](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest)**, then choose the file that matches your machine:
 
@@ -25,13 +25,13 @@ Download the latest build from **[Releases](https://github.com/duckmartians/G-La
 | 🪟 **Windows 64-bit (x64)** | [`GLabsVideoDownloader-<version>-setup.exe`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Installer |
 | 🍎 **Mac with Apple chip (M1/M2/M3/M4)** | [`GLabsVideoDownloader-<version>-arm64.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | There is no Intel Mac build yet |
 
-### Step 2 — Install
+### Step 2 - Install
 
 <details open>
 <summary><b>🪟 On Windows</b></summary>
 
 1. Open the downloaded **`GLabsVideoDownloader-<version>-setup.exe`**.
-2. If **"Windows protected your PC"** (SmartScreen) appears: click **More info** → **Run anyway**. *(The app isn't code-signed with a Microsoft certificate, so it's flagged — it isn't a virus.)*
+2. If **"Windows protected your PC"** (SmartScreen) appears: click **More info** → **Run anyway**. *(The app isn't code-signed with a Microsoft certificate, so it's flagged - it isn't a virus.)*
 3. Follow the installer (you can change the install folder), then finish.
 4. Launch it from the **Start Menu** or the **Desktop** shortcut.
 
@@ -50,18 +50,18 @@ Download the latest build from **[Releases](https://github.com/duckmartians/G-La
 
 </details>
 
-### Step 3 — Free, no account
+### Step 3 - Free, no account
 
-The app is **free**: no account, no license key, no locked features. The download engine (yt-dlp) and FFmpeg are bundled — no Python, yt-dlp or FFmpeg to install.
+The app is **free**: no account, no license key, no locked features. The download engine (yt-dlp) and FFmpeg are bundled - no Python, yt-dlp or FFmpeg to install.
 
-The app **checks GitHub Releases for a new version** on launch (the version badge in the title bar). Click **Update now**: on Windows it downloads and runs the new installer, then restarts; on macOS it closes the app and opens the new `.dmg` — drag the app into Applications to replace the old one.
+The app **checks GitHub Releases for a new version** on launch (the version badge in the title bar). Click **Update now**: on Windows it downloads and runs the new installer, then restarts; on macOS it closes the app and opens the new `.dmg` - drag the app into Applications to replace the old one.
 
 ---
 
 ## First run
 
-1. **Paste one or more links** into **Download link** — a single video, a playlist, a whole channel or YouTube Shorts; one link per line.
-2. **Pick formats** under **Format & quality** — MP4, MP3, thumbnail, subtitles, in any combination.
+1. **Paste one or more links** into **Download link** - a single video, a playlist, a whole channel or YouTube Shorts; one link per line.
+2. **Pick formats** under **Format & quality** - MP4, MP3, thumbnail, subtitles, in any combination.
 3. **Add to the queue.** For a playlist or channel, use **Preview & select** to tick exactly the videos you want.
 4. **Press Start.** Files land in `Documents/G-Labs Video Downloader` by default (change it under **Settings → Download folder**).
 
@@ -71,18 +71,18 @@ The app **checks GitHub Releases for a new version** on launch (the version badg
 
 ![G-Labs Video Downloader](docs/screenshots/01-main-v2.png)
 
-- **Paste anything** — single videos, playlists, whole channels, YouTube Shorts; one link per line for bulk adds. A **?** button opens a guide to every supported platform and link shape.
-- **Formats, multi-select** — any combination in one pass: MP4 (best / 1080p / 720p / 480p, applied as a **height cap**) · MP3 (320 / 256 / 192 / 128 kbps) · JPG thumbnail · SRT subtitles · **extras only** (thumbnail/subtitles without the video).
-- **Add first, download when ready** — links go into a table; **Start / Pause / Stop** are separate actions.
-- **Parallel queue** — 1–10 concurrent downloads (3 by default) with per-item progress, speed and ETA; **status filters** (in progress / finished / errors / canceled) and row selection to run just the ticked rows.
-- **Playlist / channel preview** — fetch the item list first and tick what you want (Videos/Shorts tabs for YouTube channels); the list streams in live.
-- **Smart dedup** — a persistent history skips videos you already have (per format); one click re-downloads anyway.
-- **Retry** — per item, or retry every failed download (plus the engine's own retry with backoff).
-- **Export CSV / direct links** — export the queue and errors (Excel-friendly UTF-8 BOM), or resolve direct media URLs without downloading; an activity log with copy/export buttons.
-- **Cookies, saved per platform** — Netscape `cookies.txt`, extension JSON, or a raw `a=1; b=2` header string, for age-restricted / login-only videos and **private playlists**.
-- **Proxy pool** — any proxy format, saved list, round-robin rotation, re-check and one-click removal of dead proxies.
-- **Self-updating engine** — the download engine checks for a new version every 24 h (plus a manual **Update engine** button) so site changes don't break you.
-- **6 languages** — English, Tiếng Việt, 简体中文, Español, العربية (RTL), Русский.
+- **Paste anything** - single videos, playlists, whole channels, YouTube Shorts; one link per line for bulk adds. A **?** button opens a guide to every supported platform and link shape.
+- **Formats, multi-select** - any combination in one pass: MP4 (best / 1080p / 720p / 480p, applied as a **height cap**) · MP3 (320 / 256 / 192 / 128 kbps) · JPG thumbnail · SRT subtitles · **extras only** (thumbnail/subtitles without the video).
+- **Add first, download when ready** - links go into a table; **Start / Pause / Stop** are separate actions.
+- **Parallel queue** - 1-10 concurrent downloads (3 by default) with per-item progress, speed and ETA; **status filters** (in progress / finished / errors / canceled) and row selection to run just the ticked rows.
+- **Playlist / channel preview** - fetch the item list first and tick what you want (Videos/Shorts tabs for YouTube channels); the list streams in live.
+- **Smart dedup** - a persistent history skips videos you already have (per format); one click re-downloads anyway.
+- **Retry** - per item, or retry every failed download (plus the engine's own retry with backoff).
+- **Export CSV / direct links** - export the queue and errors (Excel-friendly UTF-8 BOM), or resolve direct media URLs without downloading; an activity log with copy/export buttons.
+- **Cookies, saved per platform** - Netscape `cookies.txt`, extension JSON, or a raw `a=1; b=2` header string, for age-restricted / login-only videos and **private playlists**.
+- **Proxy pool** - any proxy format, saved list, round-robin rotation, re-check and one-click removal of dead proxies.
+- **Self-updating engine** - the download engine checks for a new version every 24 h (plus a manual **Update engine** button) so site changes don't break you.
+- **6 languages** - English, Tiếng Việt, 简体中文, Español, العربية (RTL), Русский.
 
 ---
 
@@ -92,7 +92,7 @@ The app **checks GitHub Releases for a new version** on launch (the version badg
 
 ![Main window](docs/screenshots/01-main-v2.png)
 
-The left column holds **Download link**, **Format & quality**, **Settings** (parallel downloads, download folder), **Cookies** and **Proxy**; the right column is the **Download queue** with Start / Pause / Stop, status filters, **Retry failed**, **Export CSV**, the direct-link resolver and the engine version with its **Update engine** button. A high parallel-download value risks YouTube rate limits (HTTP 429) — 3 is the safe default.
+The left column holds **Download link**, **Format & quality**, **Settings** (parallel downloads, download folder), **Cookies** and **Proxy**; the right column is the **Download queue** with Start / Pause / Stop, status filters, **Retry failed**, **Export CSV**, the direct-link resolver and the engine version with its **Update engine** button. A high parallel-download value risks YouTube rate limits (HTTP 429) - 3 is the safe default.
 
 ### 📋 Playlist / channel preview
 
@@ -110,23 +110,23 @@ The **?** button opens a detailed guide to every supported platform and the link
 
 ![Cookies](docs/screenshots/04-cookies-v2.png)
 
-For age-restricted / login-required videos and private playlists. Paste or import cookies in ANY format — Netscape `cookies.txt`, browser-extension JSON export, or a raw `a=1; b=2` header string (a raw string needs a specific platform selected so the domain is known). Cookies are saved per platform, and each saved cookie shows whether it is actually **logged in**.
+For age-restricted / login-required videos and private playlists. Paste or import cookies in ANY format - Netscape `cookies.txt`, browser-extension JSON export, or a raw `a=1; b=2` header string (a raw string needs a specific platform selected so the domain is known). Cookies are saved per platform, and each saved cookie shows whether it is actually **logged in**.
 
 #### Cookies that last (YouTube)
 
-YouTube **rotates its login cookies every few hours**, so a cookie file exported from your everyday browser goes stale quickly — it works right after import, then fails on the next session even though the file is still saved in full. For long-lived cookies:
+YouTube **rotates its login cookies every few hours**, so a cookie file exported from your everyday browser goes stale quickly - it works right after import, then fails on the next session even though the file is still saved in full. For long-lived cookies:
 
 1. Open an **Incognito / Private window** and sign in to YouTube.
 2. **Export the cookies** (e.g. the Cookie-Exporter extension) right away.
-3. **Close the incognito window** immediately — don't open any other YouTube tab.
+3. **Close the incognito window** immediately - don't open any other YouTube tab.
 
-The frozen incognito session isn't refreshed by a running browser, so the exported cookies stay valid far longer. A copied `document.cookie` header string won't work at all — the login cookies are HttpOnly and invisible to it.
+The frozen incognito session isn't refreshed by a running browser, so the exported cookies stay valid far longer. A copied `document.cookie` header string won't work at all - the login cookies are HttpOnly and invisible to it.
 
 ### 🌐 Proxy pool
 
 ![Proxy pool](docs/screenshots/05-proxy-v2.png)
 
-Paste proxies in any format (`host:port:user:pass`, `user:pass@host:port`, full `socks5://` URLs, IPv6) and **add them to a saved list**; each download rotates through it round-robin. Lines without their own scheme use the default type; lines starting with `#` are ignored. **Re-check** tests the proxies (up to 20 per round), auto-detects HTTP / SOCKS4 / SOCKS5 and tags the dead ones — then **Remove the dead proxies** in one click.
+Paste proxies in any format (`host:port:user:pass`, `user:pass@host:port`, full `socks5://` URLs, IPv6) and **add them to a saved list**; each download rotates through it round-robin. Lines without their own scheme use the default type; lines starting with `#` are ignored. **Re-check** tests the proxies (up to 20 per round), auto-detects HTTP / SOCKS4 / SOCKS5 and tags the dead ones - then **Remove the dead proxies** in one click.
 
 ### 🕘 History
 
@@ -138,7 +138,7 @@ A persistent download history. Videos already downloaded in a given format are s
 
 ![RTL (العربية)](docs/screenshots/07-rtl-arabic-v2.png)
 
-Switch between English, Tiếng Việt, 简体中文, Español, Русский and العربية — Arabic uses a full right-to-left layout.
+Switch between English, Tiếng Việt, 简体中文, Español, Русский and العربية - Arabic uses a full right-to-left layout.
 
 ---
 
@@ -157,21 +157,21 @@ Everything stays on your computer. Uninstalling on Windows keeps this data folde
 
 ## Troubleshooting
 
-**Age-restricted, login-only or private-playlist videos fail** — add cookies for that platform under **Cookies**, and check that the saved cookie shows as logged in. For YouTube, export from an incognito window as described in [Cookies that last](#cookies-that-last-youtube).
+**Age-restricted, login-only or private-playlist videos fail** - add cookies for that platform under **Cookies**, and check that the saved cookie shows as logged in. For YouTube, export from an incognito window as described in [Cookies that last](#cookies-that-last-youtube).
 
-**YouTube cookies worked yesterday but not today** — YouTube rotated them. Re-export from a fresh incognito session and close the window right away.
+**YouTube cookies worked yesterday but not today** - YouTube rotated them. Re-export from a fresh incognito session and close the window right away.
 
-**Downloads start failing with HTTP 429 / rate limits** — lower **Parallel downloads** (3 is the safe default), or enable a proxy pool.
+**Downloads start failing with HTTP 429 / rate limits** - lower **Parallel downloads** (3 is the safe default), or enable a proxy pool.
 
-**A site that used to work suddenly breaks** — click **Update engine** in the queue toolbar (wait for running downloads to finish first); the engine also checks for updates once a day.
+**A site that used to work suddenly breaks** - click **Update engine** in the queue toolbar (wait for running downloads to finish first); the engine also checks for updates once a day.
 
-**"No links resolved" when getting direct links** — check your cookies and proxy settings.
+**"No links resolved" when getting direct links** - check your cookies and proxy settings.
 
-**Windows blocks it at "Windows protected your PC"** — click **More info → Run anyway**. The app isn't code-signed with a Microsoft certificate, so it's flagged — it isn't a virus.
+**Windows blocks it at "Windows protected your PC"** - click **More info → Run anyway**. The app isn't code-signed with a Microsoft certificate, so it's flagged - it isn't a virus.
 
-**macOS says the app is damaged / can't be opened** — it isn't signed by Apple. Right-click → **Open** the first time, or run `xattr -dr com.apple.quarantine "/Applications/G-Labs Video Downloader.app"`.
+**macOS says the app is damaged / can't be opened** - it isn't signed by Apple. Right-click → **Open** the first time, or run `xattr -dr com.apple.quarantine "/Applications/G-Labs Video Downloader.app"`.
 
-**An update won't install** — download the latest build manually from [Releases](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest).
+**An update won't install** - download the latest build manually from [Releases](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest).
 
 ---
 
