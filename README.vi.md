@@ -22,8 +22,8 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Lab
 
 | Máy của bạn | Tải tệp | Ghi chú |
 |---|---|---|
-| 🪟 **Windows 64-bit (x64)** | `GLabsVideoDownloader-<version>-setup.exe` | Bộ cài đặt |
-| 🍎 **Mac chip Apple (M1/M2/M3/M4)** | `GLabsVideoDownloader-<version>-arm64.dmg` | Chưa có bản cho Mac chip Intel |
+| 🪟 **Windows 64-bit (x64)** | [`GLabsVideoDownloader-<version>-setup.exe`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Bộ cài đặt |
+| 🍎 **Mac chip Apple (M1/M2/M3/M4)** | [`GLabsVideoDownloader-<version>-arm64.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Chưa có bản cho Mac chip Intel |
 
 ### Bước 2 — Cài đặt
 

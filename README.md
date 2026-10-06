@@ -22,8 +22,8 @@ Download the latest build from **[Releases](https://github.com/duckmartians/G-La
 
 | Your machine | Download | Notes |
 |---|---|---|
-| 🪟 **Windows 64-bit (x64)** | `GLabsVideoDownloader-<version>-setup.exe` | Installer |
-| 🍎 **Mac with Apple chip (M1/M2/M3/M4)** | `GLabsVideoDownloader-<version>-arm64.dmg` | There is no Intel Mac build yet |
+| 🪟 **Windows 64-bit (x64)** | [`GLabsVideoDownloader-<version>-setup.exe`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Installer |
+| 🍎 **Mac with Apple chip (M1/M2/M3/M4)** | [`GLabsVideoDownloader-<version>-arm64.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | There is no Intel Mac build yet |
 
 ### Step 2 — Install
 
