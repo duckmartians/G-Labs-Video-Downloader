@@ -9,7 +9,8 @@
 
 <p align="center">
   <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest"><img alt="Tải về cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest"><img alt="Tải về cho macOS (Apple Silicon)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest"><img alt="Tải về cho macOS (Apple Silicon)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest"><img alt="Tải về cho macOS (Intel)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
 ---
@@ -23,7 +24,14 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Lab
 | Máy của bạn | Tải tệp | Ghi chú |
 |---|---|---|
 | 🪟 **Windows 64-bit (x64)** | [`GLabsVideoDownloader-<version>-setup.exe`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Bộ cài đặt |
-| 🍎 **Mac chip Apple (M1/M2/M3/M4)** | [`GLabsVideoDownloader-<version>-arm64.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Chưa có bản cho Mac chip Intel |
+| 🍎 **Mac chip Apple (M1/M2/M3/M4)** | [`GLabsVideoDownloader-<version>-arm64.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Mac từ khoảng cuối 2020 về sau |
+| 🍎 **Mac chip Intel** | [`GLabsVideoDownloader-<version>-intel.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Mac đời cũ (trước 2020), có từ bản 1.0.2 |
+
+**Không chắc Mac của bạn chip gì?** Bấm biểu tượng  ở góc trên bên trái → **About This Mac**:
+- Có dòng **Chip** ghi "Apple M1 / M2 / M3…" → tải bản **arm64**.
+- Có dòng **Processor** ghi "Intel…" → tải bản **intel**.
+
+> Tải nhầm bản **Intel** cho máy Apple thì vẫn chạy được nhưng chậm hơn; còn tải nhầm bản **arm64** cho máy Intel sẽ **không mở được**. Nên chọn đúng.
 
 ### Bước 2 - Cài đặt
 
