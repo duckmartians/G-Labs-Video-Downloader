@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest"><img alt="Tải về cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest"><img alt="Tải về cho macOS (Apple Silicon)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest"><img alt="Tải về cho macOS (Intel)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-setup.exe"><img alt="Tải về cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-mac-arm64.dmg"><img alt="Tải về cho macOS (Apple Silicon)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-mac-intel.dmg"><img alt="Tải về cho macOS (Intel)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
 ---
@@ -23,9 +23,9 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Lab
 
 | Máy của bạn | Tải tệp | Ghi chú |
 |---|---|---|
-| 🪟 **Windows 64-bit (x64)** | [`GLabsVideoDownloader-<version>-setup.exe`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Bộ cài đặt |
-| 🍎 **Mac chip Apple (M1/M2/M3/M4)** | [`GLabsVideoDownloader-<version>-arm64.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Mac từ khoảng cuối 2020 về sau |
-| 🍎 **Mac chip Intel** | [`GLabsVideoDownloader-<version>-intel.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Mac đời cũ (trước 2020), có từ bản 1.0.2 |
+| 🪟 **Windows 64-bit (x64)** | [`G-Labs-Video-Downloader-setup.exe`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-setup.exe) | Bộ cài đặt |
+| 🍎 **Mac chip Apple (M1/M2/M3/M4)** | [`G-Labs-Video-Downloader-mac-arm64.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-mac-arm64.dmg) | Mac từ khoảng cuối 2020 về sau |
+| 🍎 **Mac chip Intel** | [`G-Labs-Video-Downloader-mac-intel.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-mac-intel.dmg) | Mac đời cũ (trước 2020), có từ bản 1.0.2 |
 
 **Không chắc Mac của bạn chip gì?** Bấm biểu tượng  ở góc trên bên trái → **About This Mac**:
 - Có dòng **Chip** ghi "Apple M1 / M2 / M3…" → tải bản **arm64**.
@@ -38,7 +38,7 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/G-Lab
 <details open>
 <summary><b>🪟 Trên Windows</b></summary>
 
-1. Mở tệp **`GLabsVideoDownloader-<version>-setup.exe`** vừa tải.
+1. Mở tệp **`G-Labs-Video-Downloader-setup.exe`** vừa tải.
 2. Nếu hiện bảng **"Windows protected your PC"** (SmartScreen): bấm **More info** → **Run anyway**. *(App chưa mua chứng chỉ ký của Microsoft nên bị cảnh báo - không phải virus.)*
 3. Làm theo trình cài đặt (có thể đổi thư mục cài) tới khi xong.
 4. Mở app từ **Start Menu** hoặc lối tắt trên **Desktop**.

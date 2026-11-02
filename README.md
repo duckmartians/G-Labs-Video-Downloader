@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest"><img alt="Download for macOS (Apple Silicon)" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest"><img alt="Download for macOS (Intel)" src="https://img.shields.io/badge/Download-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-mac-arm64.dmg"><img alt="Download for macOS (Apple Silicon)" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-mac-intel.dmg"><img alt="Download for macOS (Intel)" src="https://img.shields.io/badge/Download-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
 ---
@@ -23,9 +23,9 @@ Download the latest build from **[Releases](https://github.com/duckmartians/G-La
 
 | Your machine | Download | Notes |
 |---|---|---|
-| 🪟 **Windows 64-bit (x64)** | [`GLabsVideoDownloader-<version>-setup.exe`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Installer |
-| 🍎 **Mac with Apple chip (M1/M2/M3/M4)** | [`GLabsVideoDownloader-<version>-arm64.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Macs from about late 2020 onward |
-| 🍎 **Mac with Intel chip** | [`GLabsVideoDownloader-<version>-intel.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest) | Older Macs (before 2020), from version 1.0.2 |
+| 🪟 **Windows 64-bit (x64)** | [`G-Labs-Video-Downloader-setup.exe`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-setup.exe) | Installer |
+| 🍎 **Mac with Apple chip (M1/M2/M3/M4)** | [`G-Labs-Video-Downloader-mac-arm64.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-mac-arm64.dmg) | Macs from about late 2020 onward |
+| 🍎 **Mac with Intel chip** | [`G-Labs-Video-Downloader-mac-intel.dmg`](https://github.com/duckmartians/G-Labs-Video-Downloader/releases/latest/download/G-Labs-Video-Downloader-mac-intel.dmg) | Older Macs (before 2020), from version 1.0.2 |
 
 **Not sure which chip your Mac has?** Click the  menu at the top left → **About This Mac**:
 - A **Chip** line saying "Apple M1 / M2 / M3…" → get the **arm64** build.
@@ -38,7 +38,7 @@ Download the latest build from **[Releases](https://github.com/duckmartians/G-La
 <details open>
 <summary><b>🪟 On Windows</b></summary>
 
-1. Open the downloaded **`GLabsVideoDownloader-<version>-setup.exe`**.
+1. Open the downloaded **`G-Labs-Video-Downloader-setup.exe`**.
 2. If **"Windows protected your PC"** (SmartScreen) appears: click **More info** → **Run anyway**. *(The app isn't code-signed with a Microsoft certificate, so it's flagged - it isn't a virus.)*
 3. Follow the installer (you can change the install folder), then finish.
 4. Launch it from the **Start Menu** or the **Desktop** shortcut.
