@@ -1,6 +1,6 @@
 <h1 align="center">G-Labs Video Downloader</h1>
 
-<p align="center"><b>A free desktop app to download videos, MP3 audio, thumbnails and subtitles from YouTube, TikTok, Facebook, Instagram, X and 1,800+ other sites - nothing else to install.</b></p>
+<p align="center"><b>A free desktop app to download videos, MP3 audio, photo posts, thumbnails and subtitles from YouTube, TikTok, Facebook, Instagram, X and 1,800+ other sites - nothing else to install.</b></p>
 
 <p align="center">
   <b>English</b> ·
@@ -69,7 +69,7 @@ The app **checks GitHub Releases for a new version** on launch (the version badg
 ## First run
 
 1. **Paste one or more links** into **Download link** - a single video, a playlist, a whole channel or YouTube Shorts; one link per line.
-2. **Pick formats** under **Format & quality** - MP4, MP3, thumbnail, subtitles, in any combination.
+2. **Pick formats** under **Format & quality** - MP4, MP3, images, thumbnail, subtitles, in any combination.
 3. **Add to the queue.** For a playlist or channel, use **Preview & select** to tick exactly the videos you want.
 4. **Press Start.** Files land in `Documents/G-Labs Video Downloader` by default (change it under **Settings → Download folder**).
 
@@ -80,7 +80,7 @@ The app **checks GitHub Releases for a new version** on launch (the version badg
 ![G-Labs Video Downloader](docs/screenshots/01-main-v2.png)
 
 - **Paste anything** - single videos, playlists, whole channels, YouTube Shorts; one link per line for bulk adds. A **?** button opens a guide to every supported platform and link shape.
-- **Formats, multi-select** - any combination in one pass: MP4 (best / 1080p / 720p / 480p, applied as a **height cap**) · MP3 (320 / 256 / 192 / 128 kbps) · JPG thumbnail · SRT subtitles · **extras only** (thumbnail/subtitles without the video).
+- **Formats, multi-select** - any combination in one pass: MP4 (best / 1080p / 720p / 480p, applied as a **height cap**) · MP3 (320 / 256 / 192 / 128 kbps) · **Images** (every picture of a photo post: TikTok slideshows, X picture tweets, Instagram photos and carousels, Facebook photos and albums) · JPG thumbnail · SRT subtitles · **extras only** (thumbnail/subtitles without the video).
 - **Add first, download when ready** - links go into a table; **Start / Pause / Stop** are separate actions.
 - **Parallel queue** - 1-10 concurrent downloads (3 by default) with per-item progress, speed and ETA; **status filters** (in progress / finished / errors / canceled) and row selection to run just the ticked rows.
 - **Playlist / channel preview** - fetch the item list first and tick what you want (Videos/Shorts tabs for YouTube channels); the list streams in live.

@@ -1,6 +1,6 @@
 <h1 align="center">G-Labs Video Downloader</h1>
 
-<p align="center"><b>Ứng dụng desktop miễn phí tải video, nhạc MP3, thumbnail và phụ đề từ YouTube, TikTok, Facebook, Instagram, X và hơn 1.800 trang khác - không cần cài thêm gì.</b></p>
+<p align="center"><b>Ứng dụng desktop miễn phí tải video, nhạc MP3, bài đăng ảnh, thumbnail và phụ đề từ YouTube, TikTok, Facebook, Instagram, X và hơn 1.800 trang khác - không cần cài thêm gì.</b></p>
 
 <p align="center">
   <a href="README.md">English</a> ·
@@ -69,7 +69,7 @@ App **kiểm tra bản mới trên GitHub Releases** mỗi lần mở (huy hiệ
 ## Lần chạy đầu tiên
 
 1. **Dán một hoặc nhiều link** vào ô **Link cần tải** - video lẻ, playlist, cả kênh hay YouTube Shorts; mỗi dòng một link.
-2. **Chọn định dạng** ở mục **Định dạng & chất lượng** - MP4, MP3, thumbnail, phụ đề, kết hợp tuỳ ý.
+2. **Chọn định dạng** ở mục **Định dạng & chất lượng** - MP4, MP3, ảnh, thumbnail, phụ đề, kết hợp tuỳ ý.
 3. **Thêm vào hàng đợi.** Với playlist hoặc kênh, dùng **Xem trước & chọn** để tick đúng video muốn tải.
 4. **Bấm Bắt đầu tải.** File mặc định về `Documents/G-Labs Video Downloader` (đổi ở **Cài đặt → Thư mục lưu**).
 
@@ -80,7 +80,7 @@ App **kiểm tra bản mới trên GitHub Releases** mỗi lần mở (huy hiệ
 ![G-Labs Video Downloader](docs/screenshots/01-main-v2.png)
 
 - **Dán gì cũng được** - video lẻ, playlist, cả kênh, YouTube Shorts; dán nhiều link, mỗi dòng một link. Nút **?** mở hướng dẫn mọi nền tảng và kiểu link hỗ trợ.
-- **Chọn nhiều định dạng cùng lúc** - MP4 (tốt nhất / 1080p / 720p / 480p, là **mức trần** độ phân giải) · MP3 (320 / 256 / 192 / 128 kbps) · thumbnail JPG · phụ đề SRT · **chỉ lấy kèm** (thumbnail/phụ đề mà không tải video).
+- **Chọn nhiều định dạng cùng lúc** - MP4 (tốt nhất / 1080p / 720p / 480p, là **mức trần** độ phân giải) · MP3 (320 / 256 / 192 / 128 kbps) · **Ảnh** (toàn bộ ảnh của bài đăng ảnh: slideshow TikTok, tweet ảnh trên X, ảnh và album Instagram, ảnh và album Facebook) · thumbnail JPG · phụ đề SRT · **chỉ lấy kèm** (thumbnail/phụ đề mà không tải video).
 - **Thêm trước, tải khi sẵn sàng** - link vào bảng trước; **Bắt đầu / Tạm dừng / Dừng** là các nút riêng.
 - **Hàng đợi song song** - 1-10 luồng (mặc định 3), hiển thị %, tốc độ, thời gian còn lại; **lọc theo trạng thái** (đang xử lý / hoàn thành / lỗi / huỷ) và tick chọn hàng để chỉ chạy mục đã chọn.
 - **Xem trước playlist / kênh** - lấy danh sách trước rồi tick video muốn tải (kênh YouTube có tab Video/Shorts); danh sách chảy về theo thời gian thực.
