@@ -77,7 +77,7 @@ App **kiểm tra bản mới trên GitHub Releases** mỗi lần mở (huy hiệ
 
 ## Tính năng
 
-![G-Labs Video Downloader](docs/screenshots/01-main-v2.png)
+![G-Labs Video Downloader](docs/screenshots/vi/01-main.png)
 
 - **Dán gì cũng được** - video lẻ, playlist, cả kênh, YouTube Shorts; dán nhiều link, mỗi dòng một link. Nút **?** mở hướng dẫn mọi nền tảng và kiểu link hỗ trợ.
 - **Chọn nhiều định dạng cùng lúc** - MP4 (tốt nhất / 1080p / 720p / 480p, là **mức trần** độ phân giải) · MP3 (320 / 256 / 192 / 128 kbps) · **Ảnh** (toàn bộ ảnh của bài đăng ảnh: slideshow TikTok, tweet ảnh trên X, ảnh và album Instagram, ảnh và album Facebook) · thumbnail JPG · phụ đề SRT · **chỉ lấy kèm** (thumbnail/phụ đề mà không tải video).
@@ -98,25 +98,31 @@ App **kiểm tra bản mới trên GitHub Releases** mỗi lần mở (huy hiệ
 
 ### ⬇️ Link, định dạng &amp; hàng đợi
 
-![Cửa sổ chính](docs/screenshots/01-main-v2.png)
+![Cửa sổ chính](docs/screenshots/vi/01-main.png)
 
 Cột trái gồm **Link cần tải**, **Định dạng & chất lượng**, **Cài đặt** (số luồng tải song song, thư mục lưu), **Cookie** và **Proxy**; cột phải là **Hàng đợi tải** với Bắt đầu / Tạm dừng / Dừng, bộ lọc trạng thái, **Thử lại lỗi**, **Xuất CSV**, nút lấy link tải trực tiếp, cùng phiên bản engine và nút **Cập nhật engine**. Đặt số luồng cao dễ bị YouTube chặn tạm (HTTP 429) - mặc định 3 là an toàn.
 
+### 🖼️ Ảnh từ bài đăng ảnh
+
+![Ảnh từ bài đăng ảnh](docs/screenshots/vi/02-images.png)
+
+Tick **Ảnh** ở mục **Định dạng & chất lượng** để lưu toàn bộ ảnh của một bài: slideshow TikTok (kể cả link rút gọn `vt.tiktok.com`), tweet ảnh trên X ở cỡ gốc, ảnh và album Instagram, ảnh và album Facebook. Mỗi ảnh là một file đánh số (`…_01.jpg`, `…_02.jpg`), tải qua proxy như video. Tick cả **Video** lẫn **Ảnh** khi tải một kênh hay danh sách lẫn lộn: bài ảnh lấy ảnh, bài video lấy video, dòng không hợp với bài ghi **Bỏ qua** thay vì báo lỗi.
+
 ### 📋 Xem trước playlist / kênh
 
-![Xem trước playlist / kênh](docs/screenshots/02-preview-v2.png)
+![Xem trước playlist / kênh](docs/screenshots/vi/03-preview.png)
 
 **Xem trước & chọn** lấy danh sách video của playlist hoặc kênh trước; danh sách chảy về theo thời gian thực nên có thể bắt đầu trước khi tải xong. Tick đúng video muốn tải (hoặc kéo chuột để quét chọn nhanh); kênh YouTube chọn được tab Video hoặc Shorts. Nếu link video dán vào nằm trong một playlist, app hỏi bạn chỉ tải video đó hay xem cả playlist.
 
 ### ❓ Hướng dẫn link hỗ trợ
 
-![Hướng dẫn link hỗ trợ](docs/screenshots/03-help-v2.png)
+![Hướng dẫn link hỗ trợ](docs/screenshots/vi/04-help.png)
 
 Nút **?** mở hướng dẫn chi tiết mọi nền tảng được hỗ trợ và các kiểu link mỗi nền tảng nhận.
 
 ### 🍪 Cookie
 
-![Cookie](docs/screenshots/04-cookies-v2.png)
+![Cookie](docs/screenshots/vi/05-cookies.png)
 
 Cho video giới hạn tuổi / cần đăng nhập và playlist riêng tư. Dán hoặc nhập cookie định dạng NÀO cũng được - `cookies.txt` Netscape, JSON export từ extension, hoặc chuỗi header thô `a=1; b=2` (chuỗi thô cần chọn một nền tảng cụ thể để biết domain). Cookie được lưu theo từng nền tảng, và mỗi cookie đã lưu hiện rõ có **đăng nhập** hay không.
 
@@ -132,19 +138,19 @@ Phiên ẩn danh bị "đóng băng", không có trình duyệt nào tiếp tụ
 
 ### 🌐 Proxy pool
 
-![Proxy pool](docs/screenshots/05-proxy-v2.png)
+![Proxy pool](docs/screenshots/vi/06-proxy.png)
 
 Dán proxy định dạng nào cũng được (`host:port:user:pass`, `user:pass@host:port`, URL `socks5://`, IPv6) và **thêm vào danh sách đã lưu**; mỗi video tải xoay vòng qua danh sách. Dòng không ghi scheme dùng loại mặc định; dòng bắt đầu bằng `#` bị bỏ qua. **Kiểm tra lại** test proxy (tối đa 20 proxy mỗi lượt), tự nhận diện HTTP / SOCKS4 / SOCKS5 và đánh dấu proxy hỏng - rồi **Xoá các proxy lỗi** bằng một cú bấm.
 
 ### 🕘 Lịch sử
 
-![Lịch sử tải](docs/screenshots/06-history-v2.png)
+![Lịch sử tải](docs/screenshots/vi/07-history.png)
 
 Lịch sử tải được lưu lại. Video đã tải theo một định dạng sẽ tự được bỏ qua; muốn tải lại chỉ cần một nút.
 
 ### 🌍 Ngôn ngữ &amp; giao diện phải-sang-trái
 
-![RTL (العربية)](docs/screenshots/07-rtl-arabic-v2.png)
+![RTL (العربية)](docs/screenshots/08-rtl-arabic.png)
 
 Chuyển giữa English, Tiếng Việt, 简体中文, Español, Русский và العربية - tiếng Ả Rập dùng giao diện phải-sang-trái hoàn chỉnh.
 

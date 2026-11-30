@@ -77,7 +77,7 @@ The app **checks GitHub Releases for a new version** on launch (the version badg
 
 ## Features
 
-![G-Labs Video Downloader](docs/screenshots/01-main-v2.png)
+![G-Labs Video Downloader](docs/screenshots/en/01-main.png)
 
 - **Paste anything** - single videos, playlists, whole channels, YouTube Shorts; one link per line for bulk adds. A **?** button opens a guide to every supported platform and link shape.
 - **Formats, multi-select** - any combination in one pass: MP4 (best / 1080p / 720p / 480p, applied as a **height cap**) · MP3 (320 / 256 / 192 / 128 kbps) · **Images** (every picture of a photo post: TikTok slideshows, X picture tweets, Instagram photos and carousels, Facebook photos and albums) · JPG thumbnail · SRT subtitles · **extras only** (thumbnail/subtitles without the video).
@@ -98,25 +98,31 @@ The app **checks GitHub Releases for a new version** on launch (the version badg
 
 ### ⬇️ Download link, formats &amp; queue
 
-![Main window](docs/screenshots/01-main-v2.png)
+![Main window](docs/screenshots/en/01-main.png)
 
 The left column holds **Download link**, **Format & quality**, **Settings** (parallel downloads, download folder), **Cookies** and **Proxy**; the right column is the **Download queue** with Start / Pause / Stop, status filters, **Retry failed**, **Export CSV**, the direct-link resolver and the engine version with its **Update engine** button. A high parallel-download value risks YouTube rate limits (HTTP 429) - 3 is the safe default.
 
+### 🖼️ Photos from photo posts
+
+![Photos from photo posts](docs/screenshots/en/02-images.png)
+
+Tick **Images** under **Format & quality** to save every picture of a post: TikTok slideshows (short `vt.tiktok.com` links too), X picture tweets at original size, Instagram photos and carousels, Facebook photos and albums. Each picture is its own numbered file (`…_01.jpg`, `…_02.jpg`), downloaded through your proxies like a video. Tick both **Video** and **Images** for a channel or a mixed list: photo posts give pictures, videos give videos, and the row that does not fit the post says **Skipped** instead of failing.
+
 ### 📋 Playlist / channel preview
 
-![Playlist / channel preview](docs/screenshots/02-preview-v2.png)
+![Playlist / channel preview](docs/screenshots/en/03-preview.png)
 
 **Preview & select** fetches the playlist or channel item list first; it streams in live so you can start before it finishes. Tick the videos you want (or drag to select quickly); YouTube channels let you choose the Videos or Shorts tab. If a pasted video link sits inside a playlist, the app asks whether to download just that video or preview the whole playlist.
 
 ### ❓ Supported-links guide
 
-![Supported-links guide](docs/screenshots/03-help-v2.png)
+![Supported-links guide](docs/screenshots/en/04-help.png)
 
 The **?** button opens a detailed guide to every supported platform and the link shapes each one accepts.
 
 ### 🍪 Cookies
 
-![Cookies](docs/screenshots/04-cookies-v2.png)
+![Cookies](docs/screenshots/en/05-cookies.png)
 
 For age-restricted / login-required videos and private playlists. Paste or import cookies in ANY format - Netscape `cookies.txt`, browser-extension JSON export, or a raw `a=1; b=2` header string (a raw string needs a specific platform selected so the domain is known). Cookies are saved per platform, and each saved cookie shows whether it is actually **logged in**.
 
@@ -132,19 +138,19 @@ The frozen incognito session isn't refreshed by a running browser, so the export
 
 ### 🌐 Proxy pool
 
-![Proxy pool](docs/screenshots/05-proxy-v2.png)
+![Proxy pool](docs/screenshots/en/06-proxy.png)
 
 Paste proxies in any format (`host:port:user:pass`, `user:pass@host:port`, full `socks5://` URLs, IPv6) and **add them to a saved list**; each download rotates through it round-robin. Lines without their own scheme use the default type; lines starting with `#` are ignored. **Re-check** tests the proxies (up to 20 per round), auto-detects HTTP / SOCKS4 / SOCKS5 and tags the dead ones - then **Remove the dead proxies** in one click.
 
 ### 🕘 History
 
-![Download history](docs/screenshots/06-history-v2.png)
+![Download history](docs/screenshots/en/07-history.png)
 
 A persistent download history. Videos already downloaded in a given format are skipped automatically; one click downloads them again.
 
 ### 🌍 Languages &amp; right-to-left
 
-![RTL (العربية)](docs/screenshots/07-rtl-arabic-v2.png)
+![RTL (العربية)](docs/screenshots/08-rtl-arabic.png)
 
 Switch between English, Tiếng Việt, 简体中文, Español, Русский and العربية - Arabic uses a full right-to-left layout.
 
